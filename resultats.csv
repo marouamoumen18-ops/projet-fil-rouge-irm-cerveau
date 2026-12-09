@@ -1,0 +1,2 @@
+modele,parametres,duree_s,acc_val,rappel_1-notumor,rappel_2-glioma,rappel_3-meningioma,rappel_4-pituitary
+ViT-B/16 (fine-tuning),85801732,2084,0.9895,0.9916,0.9848,0.9851,0.9954
